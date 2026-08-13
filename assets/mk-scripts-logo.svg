@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" role="img" aria-label="MK Scripts">
+<rect width="520" height="128" rx="18" fill="#0A0D0F"/>
+<path d="M36 92V36h18l22 30 22-30h18v56H96V63L76 90 56 63v29H36z" fill="#02DEB2"/>
+<path d="M132 36h20v22l23-22h27l-30 27 32 29h-28l-24-23v23h-20V36z" fill="#F7FAFC"/>
+<text x="226" y="66" fill="#F7FAFC" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" letter-spacing="2">SCRIPTS</text>
+<text x="226" y="91" fill="#7E8A91" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="1.8">FIVEM DOCUMENTATION</text>
+</svg>
